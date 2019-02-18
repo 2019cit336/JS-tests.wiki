@@ -11,3 +11,6 @@ Abdus Sattar - Her's my favorite one. You can start off your own development of 
 
 Daniel Barr - This is my Favorite. It allows you to develop a node.js file based on the inputs you select. Really cool
 * http://idflood.github.io/ThreeNodes.js/
+
+Jasmine Washington - Here is my favorite one from D3js.org
+* http://wenchaojiang.github.io/d3game/
