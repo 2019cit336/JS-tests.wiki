@@ -15,5 +15,5 @@ Daniel Barr - This is my Favorite. It allows you to develop a node.js file based
 Jasmine Washington - Here is my favorite one from D3js.org
 * http://wenchaojiang.github.io/d3game/
 
+* [Hexgl](http://hexgl.bkcore.com/play/)
 Lilin Ou - This is my favorite one, very cool.
-*[Hexgl](http://hexgl.bkcore.com/play/)
