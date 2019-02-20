@@ -25,4 +25,6 @@ Alex Busby - Cool little racing game, this is my favorite one.
 
 *https://animejs.com/
 
+Jevon Cowell - Def the one above [Animejs](https://animejs.com/), who doesn't love animation?
+
 Matt Dilena - I chose [Stickerjs](https://github.com/cmiscm/stickerjs) because its a simple and clean js library that can add abit of personality to a website.
