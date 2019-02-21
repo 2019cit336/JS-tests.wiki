@@ -24,6 +24,7 @@ Munir Yousef - This is one that i like to mess around with.
 Alex Busby - Cool little racing game, this is my favorite one.
 
 Khananat Phuangkrad - This is my favorite one, cool and relaxing game. 
+
 *https://animejs.com/
 
 Jevon Cowell - Def the one above [Animejs](https://animejs.com/), who doesn't love animation?
