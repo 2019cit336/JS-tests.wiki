@@ -35,3 +35,6 @@ Justin Brandon - I chose Jimp as a good useful library.
  *https://github.com/oliver-moran/jimp.git
 
 Kristen Nanan - https://threejs.org/
+
+David Ferker - I like Chart.js because I enjoy looking at graphs and this makes the graphs look really nice.
+https://www.chartjs.org/
