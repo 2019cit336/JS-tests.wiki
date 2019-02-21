@@ -33,3 +33,5 @@ Matt Dilena - I chose [Stickerjs](https://github.com/cmiscm/stickerjs) because i
 
 Justin Brandon - I chose Jimp as a good useful library.
  *https://github.com/oliver-moran/jimp.git
+
+Kristen Nanan - https://threejs.org/
