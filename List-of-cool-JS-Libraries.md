@@ -42,3 +42,6 @@ https://www.chartjs.org/
 
 Cole Patterson - Animate on scroll, allows the user to add animations when you scroll down the page 
 https://github.com/michalsnik/aos
+
+Ryan Kennedy - I have used some of tensorflow (python) but found out that they made it for java script as well.
+https://js.tensorflow.org/
