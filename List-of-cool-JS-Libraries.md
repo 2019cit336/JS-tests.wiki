@@ -38,3 +38,7 @@ Kristen Nanan - https://threejs.org/
 
 David Ferker - I like Chart.js because I enjoy looking at graphs and this makes the graphs look really nice.
 https://www.chartjs.org/
+
+
+Cole Patterson - Animate on scroll, allows the user to add animations when you scroll down the page 
+https://github.com/michalsnik/aos
