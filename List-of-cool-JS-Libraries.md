@@ -30,3 +30,6 @@ Khananat Phuangkrad - This is my favorite one, cool and relaxing game.
 Jevon Cowell - Def the one above [Animejs](https://animejs.com/), who doesn't love animation?
 
 Matt Dilena - I chose [Stickerjs](https://github.com/cmiscm/stickerjs) because its a simple and clean js library that can add abit of personality to a website.
+
+Justin Brandon - I chose Jimp as a good useful library.
+ *https://github.com/oliver-moran/jimp.git
