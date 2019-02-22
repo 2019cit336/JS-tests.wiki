@@ -45,3 +45,6 @@ https://github.com/michalsnik/aos
 
 Ryan Kennedy - I have used some of tensorflow (python) but found out that they made it for java script as well.
 https://js.tensorflow.org/
+
+Jeffrey Delacruz - simple but cool loading indicator that can be used to show loading progress
+https://animejs.com/documentation/#finishedPromise
