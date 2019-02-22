@@ -51,3 +51,6 @@ https://animejs.com/documentation/#finishedPromise
 
 Eric Anderson - I love Spotify and discovering new music so I think this one is really cool - Based on React.
 http://panther.audio
+
+Marta Pineda Here is a cool JS library from https://www.hongkiat.com/blog/scrolling-effects-js-libraries/
+jScrollability lets you create single web pages with complex scroll-based animations. Upon user sroll, the element will animate based on the scroll positions. Animations run based on the scroll depth, and of course you can set the start and end of the animation.
