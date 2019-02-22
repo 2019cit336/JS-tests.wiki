@@ -48,3 +48,6 @@ https://js.tensorflow.org/
 
 Jeffrey Delacruz - simple but cool loading indicator that can be used to show loading progress
 https://animejs.com/documentation/#finishedPromise
+
+Eric Anderson - I love Spotify and discovering new music so I think this one is really cool - Based on React.
+http://panther.audio
