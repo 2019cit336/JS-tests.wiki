@@ -55,5 +55,5 @@ http://panther.audio
 Marta Pineda Here is a cool JS library from https://www.hongkiat.com/blog/scrolling-effects-js-libraries/
 jScrollability lets you create single web pages with complex scroll-based animations. Upon user sroll, the element will animate based on the scroll positions. Animations run based on the scroll depth, and of course you can set the start and end of the animation.
 
-Anthony Bradford - This is a simple JavaScript library for animating CSS. It’s easy to use, but it can really help you achieve some cool and complex CSS animations on your site.
+Anthony Bradford - Choreographer is a simple JavaScript library for animating CSS. It’s easy to use, but it can really help you achieve some cool and complex CSS animations on your site.
 * https://christinecha.github.io/choreographer-js/
