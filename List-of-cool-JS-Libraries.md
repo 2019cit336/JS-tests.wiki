@@ -59,3 +59,5 @@ Anthony Bradford - Choreographer is a simple JavaScript library for animating CS
 * https://christinecha.github.io/choreographer-js/
 
 Steve Hemberger- I found this 3D design tool interesting. https://threejs.org/
+
+Andrew Ku: A js library that obfuscates code, fun to use to mess with others. https://github.com/javascript-obfuscator/javascript-obfuscator
