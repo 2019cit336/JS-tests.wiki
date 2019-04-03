@@ -61,3 +61,5 @@ Anthony Bradford - Choreographer is a simple JavaScript library for animating CS
 Steve Hemberger- I found this 3D design tool interesting. https://threejs.org/
 
 Andrew Ku: A js library that obfuscates code, fun to use to mess with others. https://github.com/javascript-obfuscator/javascript-obfuscator
+
+Zach Bartley- I found this futuristic globe that has open source prediction on what the world will look like in 10, 20, and 30 years. It has really cool animations. https://2050.earth
